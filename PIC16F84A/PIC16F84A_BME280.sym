@@ -1,0 +1,66 @@
+004-005 @READ_PROGRAM_MEMORY8.P1
+009-00A @READ_PROGRAM_MEMORY8.P1
+00C     @SCRATCH
+00D     @SCRATCH
+00D     _RETURN_
+00E     @SCRATCH
+00F     @SCRATCH
+011     MAIN.id
+012     MAIN.t_msb
+013     MAIN.t_lsb
+014     MAIN.t_xlsb
+015     bme_wr8.reg
+015     bme_rd8.reg
+015     MAIN.@SCRATCH1
+016     bme_wr8.val
+016     @delay_ms1.P1
+016     bme_rd8.v
+017     @I2C_READ_1.P1
+017     @I2C_WRITE_1.P2
+018     @I2C_READ_1.@SCRATCH1
+019     @I2C_READ_1.@SCRATCH2
+
+ROM Allocation:
+000004  @delay_ms1
+000018  @I2C_WRITE_1
+00004C  bme_rd8
+000076  @I2C_READ_1
+0000BB  bme_wr8
+0000E2  @cinit1
+0000E2  MAIN
+0000E5  @cinit2
+
+Project Directory:
+    C:\Users\mur77\OneDrive\Desktop\PIC16F84A\
+
+Project Files:
+    PIC16F84A_BME280.c                                      [23-Ara-26 19:18  CRC=B811B5DE]
+    ..\..\..\..\..\Program Files (x86)\PICC\Devices\16F84A.h [08-Eyl-15 15:14  CRC=3D5BADDA]
+
+Source signature=32C91192
+Program memory checksum=0000
+Program memory CRC=0000
+Hex file CRC=6BED
+
+Units:
+    PIC16F84A_BME280 (main)
+
+Compiler Settings:
+    Processor:      PIC16F84A
+    Pointer Size:   8
+    Opt Level:      9
+    Short,Int,Long: UNSIGNED: 1,8,16
+    Float,Double:   32,32
+    Compile Mode:       CCS5
+
+Output Files:
+    XREF file:   PIC16F84A_BME280.xsym
+    Errors:      PIC16F84A_BME280.err
+    Ext Symbols: PIC16F84A_BME280.esym
+    INHX8:       PIC16F84A_BME280.hex
+    Symbols:     PIC16F84A_BME280.sym
+    List:        PIC16F84A_BME280.lst
+    Debug/COFF:  PIC16F84A_BME280.cof
+    Project:     PIC16F84A_BME280.ccspjt
+    Call Tree:   PIC16F84A_BME280.tre
+    Statistics:  PIC16F84A_BME280.STA

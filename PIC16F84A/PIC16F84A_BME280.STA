@@ -1,0 +1,49 @@
+
+ROM used:   271/1024 (26%)
+            271/1024 (26%) including unused fragments
+
+            0.6 Average locations per line
+            10.0 Average locations per statement
+
+RAM used:   9/68 (13%) at main() level
+            13/68 (19%) worst case
+
+Stack used: 2 worst case (2 in main + 0 for interrupts)
+Stack size: 8
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   48    27 100  PIC16F84A_BME280.c
+  406     0   0  ..\..\..\..\..\Program Files (x86)\PICC\Devices\16F84A.h
+----- -----
+  454    27 Total
+
+Page ROM  %  RAM    Vol Diff  Functions:
+---- --- --- ---    --- ----  ----------
+0     20   7    1             @delay_ms1
+ Inline         3             @I2C_READ_1
+0     52  19    1             @I2C_WRITE_1
+0    111  41    2    179  2.5  bme_rd8
+0     39  14    2    113  2.0  bme_wr8
+0     45  17    5    415  3.2  MAIN
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               3
+    Statements              27
+    Comments                73
+    Volume (V)              924
+    Difficulty (D)          7.3
+    Effort to implement (E) 6738
+    Time to implement (T)   6 minutes
+    Est Delivered Bugs (B)  0
+    Cyclomatic Complexity   1
+    Maintainability (MI)    154
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00003     4  0  
+00004-003FF   267  753  
+
+
+

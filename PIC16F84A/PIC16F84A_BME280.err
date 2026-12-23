@@ -1,0 +1,7 @@
+>>> Warning 207 "PIC16F84A_BME280.c" Line 44(1,1): Code has no effect
+>>> Warning 207 "PIC16F84A_BME280.c" Line 44(1,1): Code has no effect
+>>> Warning 207 "PIC16F84A_BME280.c" Line 44(1,1): Code has no effect
+>>> Warning 207 "PIC16F84A_BME280.c" Line 44(1,1): Code has no effect
+      Memory usage:   ROM=26%      RAM=13% - 19%
+      0 Errors,  4 Warnings.
+Build Successful.

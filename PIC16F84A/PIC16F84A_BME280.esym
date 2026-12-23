@@ -1,0 +1,824 @@
+D G "__PCM__" 0 0 ""5.049""
+D G "__DEVICE__" 0 0 ""
+D G "__DATE__" 0 0 ""23-Ara-26""
+D G "__TIME__" 0 0 ""19:19:38""
+D G "_UNICODE" 0 0 ""?""
+D G "__EVAL" 0 0 ""?"" "Standard Header file for the PIC16F84A device ////////////////"
+c L "set_tris_a" 1 3 6 "FUNCTION"
+f N "set_tris_a" 1 35 ""
+v L "value" 1 35 "int8" `53 
+f B "set_tris_a" 1 35 "void(int8 value)" `52 
+f N "set_tris_b" 1 36 ""
+v L "value" 1 36 "int8" `55 
+f B "set_tris_b" 1 36 "void(int8 value)" `54 
+f N "get_tris_a" 1 37 ""
+f B "get_tris_a" 1 37 "int8()" `56 
+f N "get_tris_b" 1 38 ""
+f B "get_tris_b" 1 38 "int8()" `57 
+f N "output_a" 1 39 ""
+v L "value" 1 39 "int8" `59 
+f B "output_a" 1 39 "void(int8 value)" `58 
+f N "output_b" 1 40 ""
+v L "value" 1 40 "int8" `61 
+f B "output_b" 1 40 "void(int8 value)" `60 
+f N "input_a" 1 41 ""
+f B "input_a" 1 41 "int8()" `62 
+f N "input_b" 1 42 ""
+f B "input_b" 1 42 "int8()" `63 
+f N "input_change_a" 1 43 ""
+f B "input_change_a" 1 43 "int8()" `64 
+f N "input_change_b" 1 44 ""
+f B "input_change_b" 1 44 "int8()" `65 
+f N "port_b_pullups" 1 45 ""
+v L "value" 1 45 "int8" `67 
+f B "port_b_pullups" 1 45 "void(int8 value)" `66 
+f N "input" 1 46 ""
+v L "pin" 1 46 "int16" `69 
+f B "input" 1 46 "int8(int16 pin)" `68 
+f N "input_state" 1 47 ""
+v L "pin" 1 47 "int16" `71 
+f B "input_state" 1 47 "int8(int16 pin)" `70 
+f N "output_low" 1 48 ""
+v L "pin" 1 48 "int16" `73 
+f B "output_low" 1 48 "void(int16 pin)" `72 
+f N "output_high" 1 49 ""
+v L "pin" 1 49 "int16" `75 
+f B "output_high" 1 49 "void(int16 pin)" `74 
+f N "output_toggle" 1 50 ""
+v L "pin" 1 50 "int16" `77 
+f B "output_toggle" 1 50 "void(int16 pin)" `76 
+f N "output_bit" 1 51 ""
+v L "pin" 1 51 "int16" `79 
+v L "level" 1 51 "int8" `80 
+f B "output_bit" 1 51 "void(int16 pin,int8 level)" `78 
+f N "output_float" 1 52 ""
+v L "pin" 1 52 "int16" `82 
+f B "output_float" 1 52 "void(int16 pin)" `81 
+f N "output_drive" 1 53 ""
+v L "pin" 1 53 "int16" `84 
+f B "output_drive" 1 53 "void(int16 pin)" `83  "Constants used to identify pins in the above are:"
+d G "PIN_A0" 1 57 "40"
+d G "PIN_A1" 1 58 "41"
+d G "PIN_A2" 1 59 "42"
+d G "PIN_A3" 1 60 "43"
+d G "PIN_A4" 1 61 "44"
+d G "PIN_B0" 1 63 "48"
+d G "PIN_B1" 1 64 "49"
+d G "PIN_B2" 1 65 "50"
+d G "PIN_B3" 1 66 "51"
+d G "PIN_B4" 1 67 "52"
+d G "PIN_B5" 1 68 "53"
+d G "PIN_B6" 1 69 "54"
+d G "PIN_B7" 1 70 "55"
+d G "FALSE" 1 73 "0"
+d G "TRUE" 1 74 "1"
+d G "BYTE" 1 76 "int8"
+d G "BOOLEAN" 1 77 "int1"
+d G "getc" 1 79 "getch"
+d G "fgetc" 1 80 "getch"
+d G "getchar" 1 81 "getch"
+d G "putc" 1 82 "putchar"
+d G "fputc" 1 83 "putchar"
+d G "fgets" 1 84 "gets"
+d G "fputs" 1 85 "puts"
+c L "output_drive" 1 3 3 "FUNCTION"
+f N "restart_cause" 1 90 ""
+f B "restart_cause" 1 90 "int8()" `85 
+f N "reset_cpu" 1 91 ""
+f B "reset_cpu" 1 91 "void()" `86 
+f N "sleep" 1 92 ""
+f B "sleep" 1 92 "void()" `87  "Constants returned from RESTART_CAUSE() are:"
+d G "WDT_FROM_SLEEP" 1 94 "3"
+d G "WDT_TIMEOUT" 1 95 "11"
+d G "MCLR_FROM_SLEEP" 1 96 "16"
+d G "MCLR_FROM_RUN" 1 97 "27"
+d G "NORMAL_POWER_UP" 1 98 "27"
+d G "BROWNOUT_RESTART" 1 99 "26"
+c L "sleep" 1 3 5 "FUNCTION"
+f N "setup_timer_0" 1 107 ""
+v L "mode" 1 107 "int8" `89 
+f B "setup_timer_0" 1 107 "void(int8 mode)" `88 
+f N "set_timer0" 1 108 ""
+v L "value" 1 108 "int8" `91 
+f B "set_timer0" 1 108 "void(int8 value)" `90 
+f N "get_timer0" 1 109 ""
+f B "get_timer0" 1 109 "int8()" `92 
+f N "setup_counters" 1 110 ""
+v L "mode" 1 110 "int8" `94 
+v L "prescaler" 1 110 "int8" `95 
+f B "setup_counters" 1 110 "void(int8 mode,int8 prescaler)" `93 
+f N "set_rtcc" 1 111 ""
+v L "value" 1 111 "int8" `97 
+f B "set_rtcc" 1 111 "void(int8 value)" `96 
+f N "get_rtcc" 1 112 ""
+f B "get_rtcc" 1 112 "int8()" `98  "Constants used for SETUP_TIMER_0() are:"
+d G "T0_INTERNAL" 1 114 "0"
+d G "T0_EXT_L_TO_H" 1 115 "32"
+d G "T0_EXT_H_TO_L" 1 116 "48"
+d G "T0_DIV_1" 1 118 "8"
+d G "T0_DIV_2" 1 119 "0"
+d G "T0_DIV_4" 1 120 "1"
+d G "T0_DIV_8" 1 121 "2"
+d G "T0_DIV_16" 1 122 "3"
+d G "T0_DIV_32" 1 123 "4"
+d G "T0_DIV_64" 1 124 "5"
+d G "T0_DIV_128" 1 125 "6"
+d G "T0_DIV_256" 1 126 "7"
+d G "T0_8_BIT" 1 129 "0"
+d G "RTCC_INTERNAL" 1 133 "0"
+d G "RTCC_EXT_L_TO_H" 1 134 "32"
+d G "RTCC_EXT_H_TO_L" 1 135 "48"
+d G "RTCC_DIV_1" 1 136 "8"
+d G "RTCC_DIV_2" 1 137 "0"
+d G "RTCC_DIV_4" 1 138 "1"
+d G "RTCC_DIV_8" 1 139 "2"
+d G "RTCC_DIV_16" 1 140 "3"
+d G "RTCC_DIV_32" 1 141 "4"
+d G "RTCC_DIV_64" 1 142 "5"
+d G "RTCC_DIV_128" 1 143 "6"
+d G "RTCC_DIV_256" 1 144 "7"
+d G "RTCC_8_BIT" 1 145 "0"
+c L "get_rtcc" 1 3 8 "FUNCTION"
+f N "setup_wdt" 1 156 ""
+v L "mode" 1 156 "int16" `100 
+f B "setup_wdt" 1 156 "void(int16 mode)" `99 
+f N "restart_wdt" 1 157 ""
+f B "restart_wdt" 1 157 "void()" `101  "Constants used for SETUP_WDT() are:"
+d G "WDT_18MS" 1 160 "8"
+d G "WDT_36MS" 1 161 "9"
+d G "WDT_72MS" 1 162 "10"
+d G "WDT_144MS" 1 163 "11"
+d G "WDT_288MS" 1 164 "12"
+d G "WDT_576MS" 1 165 "13"
+d G "WDT_1152MS" 1 166 "14"
+d G "WDT_2304MS" 1 167 "15"
+c L "restart_wdt" 1 3 3 "FUNCTION"
+f N "abs" 1 175 ""
+v L "x" 1 175 "sint8" `103 
+f B "abs" 1 175 "sint8(sint8 x)" `102 
+f N "abs" 1 176 ""
+v L "x" 1 176 "sint16" `105 
+f B "abs" 1 176 "sint16(sint16 x)" `104 
+f N "abs" 1 177 ""
+v L "x" 1 177 "sint32" `107 
+f B "abs" 1 177 "sint32(sint32 x)" `106 
+f N "abs" 1 178 ""
+v L "x" 1 178 "float" `109 
+f B "abs" 1 178 "float(float x)" `108 
+f N "_mul" 1 179 ""
+v L "??65535" 1 179 "int8" `111 
+v L "??65535" 1 179 "int8" `112 
+f B "_mul" 1 179 "int16(int8 ,int8 )" `110 
+f N "_mul" 1 180 ""
+v L "??65535" 1 180 "sint8" `114 
+v L "??65535" 1 180 "sint8" `115 
+f B "_mul" 1 180 "sint16(sint8 ,sint8 )" `113 
+f N "_mul" 1 181 ""
+v L "??65535" 1 181 "int16" `117 
+v L "??65535" 1 181 "int16" `118 
+f B "_mul" 1 181 "int32(int16 ,int16 )" `116 
+f N "_mul" 1 182 ""
+v L "??65535" 1 182 "sint16" `120 
+v L "??65535" 1 182 "sint16" `121 
+f B "_mul" 1 182 "sint32(sint16 ,sint16 )" `119  "Memory Manipulation Prototypes:"
+f N "read_bank" 1 185 ""
+v L "bank" 1 185 "int8" `123 
+v L "offset" 1 185 "int8" `124 
+f B "read_bank" 1 185 "int8(int8 bank,int8 offset)" `122 
+f N "write_bank" 1 186 ""
+v L "bank" 1 186 "int8" `126 
+v L "offset" 1 186 "int8" `127 
+v L "value" 1 186 "int8" `128 
+f B "write_bank" 1 186 "void(int8 bank,int8 offset,int8 value)" `125 
+f N "strcpy" 1 187 ""
+v L "dest" 1 187 "*int8" `130 
+v L "src" 1 187 "*int8" `131 
+f B "strcpy" 1 187 "void(*int8 dest,*int8 src)" `129 
+f N "memset" 1 188 ""
+v L "destination" 1 188 "*int8" `133 
+v L "value" 1 188 "int8" `134 
+v L "num" 1 188 "int16" `135 
+f B "memset" 1 188 "void(*int8 destination,int8 value,int16 num)" `132 
+f N "memcpy" 1 189 ""
+v L "destination" 1 189 "*int8" `137 
+v L "source" 1 189 "*int8" `138 
+v L "num" 1 189 "int16" `139 
+f B "memcpy" 1 189 "void(*int8 destination,*int8 source,int16 num)" `136  "String Prototypes:"
+f N "toupper" 1 192 ""
+v L "cvalue" 1 192 "int8" `141 
+f B "toupper" 1 192 "int8(int8 cvalue)" `140 
+f N "tolower" 1 193 ""
+v L "cvalue" 1 193 "int8" `143 
+f B "tolower" 1 193 "int8(int8 cvalue)" `142 
+f N "sprintf" 1 194 ""
+v L "string" 1 194 "*int8" `145 
+v L "cstring" 1 194 "*int8" `146 
+f B "sprintf" 1 194 "void(*int8 string,*int8 cstring,*int8 _VA_LIST)" `144  "Data Manipulators Prototypes:"
+f N "shift_left" 1 197 ""
+v L "address" 1 197 "*int8" `149 
+v L "bytes" 1 197 "int8" `150 
+v L "value" 1 197 "int8" `151 
+f B "shift_left" 1 197 "int8(*int8 address,int8 bytes,int8 value)" `148 
+f N "shift_right" 1 198 ""
+v L "address" 1 198 "*int8" `153 
+v L "bytes" 1 198 "int8" `154 
+v L "value" 1 198 "int8" `155 
+f B "shift_right" 1 198 "int8(*int8 address,int8 bytes,int8 value)" `152 
+f N "rotate_left" 1 199 ""
+v L "address" 1 199 "*int8" `157 
+v L "bytes" 1 199 "int8" `158 
+f B "rotate_left" 1 199 "void(*int8 address,int8 bytes)" `156 
+f N "rotate_right" 1 200 ""
+v L "address" 1 200 "*int8" `160 
+v L "bytes" 1 200 "int8" `161 
+f B "rotate_right" 1 200 "void(*int8 address,int8 bytes)" `159 
+f N "swap" 1 201 ""
+v L "value" 1 201 "int8" `163 
+f B "swap" 1 201 "void(int8 value)" `162 
+f N "make8" 1 202 ""
+v L "var" 1 202 "int16" `165 
+v L "offset" 1 202 "int8" `166 
+f B "make8" 1 202 "int8(int16 var,int8 offset)" `164 
+f N "make8" 1 203 ""
+v L "var" 1 203 "int32" `168 
+v L "offset" 1 203 "int8" `169 
+f B "make8" 1 203 "int8(int32 var,int8 offset)" `167 
+f N "make16" 1 204 ""
+v L "varhigh" 1 204 "int8" `171 
+v L "varlow" 1 204 "int8" `172 
+f B "make16" 1 204 "int16(int8 varhigh,int8 varlow)" `170 
+f N "make32" 1 205 ""
+v L "var1" 1 205 "int16" `174 
+f B "make32" 1 205 "int32(int16 var1)" `173 
+f N "make32" 1 206 ""
+v L "var1" 1 206 "int16" `176 
+v L "var2" 1 206 "int16" `177 
+f B "make32" 1 206 "int32(int16 var1,int16 var2)" `175 
+f N "make32" 1 207 ""
+v L "var1" 1 207 "int16" `179 
+v L "var2" 1 207 "int8" `180 
+f B "make32" 1 207 "int32(int16 var1,int8 var2)" `178 
+f N "make32" 1 208 ""
+v L "var1" 1 208 "int16" `182 
+v L "var2" 1 208 "int8" `183 
+v L "var3" 1 208 "int8" `184 
+f B "make32" 1 208 "int32(int16 var1,int8 var2,int8 var3)" `181 
+f N "make32" 1 209 ""
+v L "var1" 1 209 "int8" `186 
+f B "make32" 1 209 "int32(int8 var1)" `185 
+f N "make32" 1 210 ""
+v L "var1" 1 210 "int8" `188 
+v L "var2" 1 210 "int8" `189 
+f B "make32" 1 210 "int32(int8 var1,int8 var2)" `187 
+f N "make32" 1 211 ""
+v L "var1" 1 211 "int8" `191 
+v L "var2" 1 211 "int8" `192 
+v L "var3" 1 211 "int8" `193 
+f B "make32" 1 211 "int32(int8 var1,int8 var2,int8 var3)" `190 
+f N "make32" 1 212 ""
+v L "var1" 1 212 "int8" `195 
+v L "var2" 1 212 "int8" `196 
+v L "var3" 1 212 "int8" `197 
+v L "var4" 1 212 "int8" `198 
+f B "make32" 1 212 "int32(int8 var1,int8 var2,int8 var3,int8 var4)" `194 
+f N "make32" 1 213 ""
+v L "var1" 1 213 "int8" `200 
+v L "var2" 1 213 "int16" `201 
+f B "make32" 1 213 "int32(int8 var1,int16 var2)" `199 
+f N "make32" 1 214 ""
+v L "var1" 1 214 "int8" `203 
+v L "var2" 1 214 "int16" `204 
+v L "var3" 1 214 "int8" `205 
+f B "make32" 1 214 "int32(int8 var1,int16 var2,int8 var3)" `202 
+f N "make32" 1 215 ""
+v L "var1" 1 215 "int8" `207 
+v L "var2" 1 215 "int8" `208 
+v L "var3" 1 215 "int16" `209 
+f B "make32" 1 215 "int32(int8 var1,int8 var2,int16 var3)" `206 
+f N "bit_set" 1 216 ""
+v L "var" 1 216 "int8" `211 
+v L "bit" 1 216 "int8" `212 
+f B "bit_set" 1 216 "void(int8 var,int8 bit)" `210 
+f N "bit_set" 1 217 ""
+v L "var" 1 217 "int16" `214 
+v L "bit" 1 217 "int8" `215 
+f B "bit_set" 1 217 "void(int16 var,int8 bit)" `213 
+f N "bit_set" 1 218 ""
+v L "var" 1 218 "int32" `217 
+v L "bit" 1 218 "int8" `218 
+f B "bit_set" 1 218 "void(int32 var,int8 bit)" `216 
+f N "bit_clear" 1 219 ""
+v L "var" 1 219 "int8" `220 
+v L "bit" 1 219 "int8" `221 
+f B "bit_clear" 1 219 "void(int8 var,int8 bit)" `219 
+f N "bit_clear" 1 220 ""
+v L "var" 1 220 "int16" `223 
+v L "bit" 1 220 "int8" `224 
+f B "bit_clear" 1 220 "void(int16 var,int8 bit)" `222 
+f N "bit_clear" 1 221 ""
+v L "var" 1 221 "int32" `226 
+v L "bit" 1 221 "int8" `227 
+f B "bit_clear" 1 221 "void(int32 var,int8 bit)" `225 
+f N "bit_test" 1 222 ""
+v L "var" 1 222 "int8" `229 
+v L "bit" 1 222 "int8" `230 
+f B "bit_test" 1 222 "int8(int8 var,int8 bit)" `228 
+f N "bit_test" 1 223 ""
+v L "var" 1 223 "int16" `232 
+v L "bit" 1 223 "int8" `233 
+f B "bit_test" 1 223 "int8(int16 var,int8 bit)" `231 
+f N "bit_test" 1 224 ""
+v L "var" 1 224 "int32" `235 
+v L "bit" 1 224 "int8" `236 
+f B "bit_test" 1 224 "int8(int32 var,int8 bit)" `234  "#use delay() Prototypes:"
+f N "delay_cycles" 1 227 ""
+v L "count" 1 227 "int8" `238 
+f B "delay_cycles" 1 227 "void(int8 count)" `237 
+f N "delay_ms" 1 228 ""
+v L "time" 1 228 "int16" `240 
+f B "delay_ms" 1 228 "void(int16 time)" `239 
+f N "delay_us" 1 229 ""
+v L "time" 1 229 "int16" `242 
+f B "delay_us" 1 229 "void(int16 time)" `241  "#use rs232() Prototypes:"
+f N "putchar" 1 232 ""
+v L "cdata" 1 232 "int8" `244 
+f B "putchar" 1 232 "void(int8 cdata)" `243 
+f N "putchar" 1 233 ""
+v L "cdata" 1 233 "int8" `246 
+v L "stream" 1 233 "int8" `247 
+f B "putchar" 1 233 "void(int8 cdata,int8 stream)" `245 
+f N "puts" 1 234 ""
+v L "string" 1 234 "*int8" `249 
+f B "puts" 1 234 "void(*int8 string)" `248 
+f N "puts" 1 235 ""
+v L "string" 1 235 "*int8" `251 
+v L "stream" 1 235 "int8" `252 
+f B "puts" 1 235 "void(*int8 string,int8 stream)" `250 
+f N "getch" 1 236 ""
+f B "getch" 1 236 "int8()" `253 
+f N "getch" 1 237 ""
+v L "stream" 1 237 "int8" `255 
+f B "getch" 1 237 "int8(int8 stream)" `254 
+f N "gets" 1 238 ""
+v L "string" 1 238 "*int8" `257 
+f B "gets" 1 238 "void(*int8 string)" `256 
+f N "gets" 1 239 ""
+v L "string" 1 239 "*int8" `259 
+v L "stream" 1 239 "int8" `260 
+f B "gets" 1 239 "void(*int8 string,int8 stream)" `258 
+f N "kbhit" 1 240 ""
+f B "kbhit" 1 240 "int8()" `261 
+f N "kbhit" 1 241 ""
+v L "stream" 1 241 "int8" `263 
+f B "kbhit" 1 241 "int8(int8 stream)" `262 
+f N "printf" 1 242 ""
+v L "string" 1 242 "*int8" `265 
+f B "printf" 1 242 "void(*int8 string,*int8 _VA_LIST)" `264 
+f N "fprintf" 1 243 ""
+v L "stream" 1 243 "int8" `268 
+v L "string" 1 243 "*int8" `269 
+f B "fprintf" 1 243 "void(int8 stream,*int8 string,*int8 _VA_LIST)" `267 
+f N "putc_send" 1 244 ""
+f B "putc_send" 1 244 "void()" `271 
+f N "fputc_send" 1 245 ""
+v L "stream" 1 245 "int8" `273 
+f B "fputc_send" 1 245 "void(int8 stream)" `272 
+f N "rcv_buffer_full" 1 246 ""
+f B "rcv_buffer_full" 1 246 "int8()" `274 
+f N "rcv_buffer_full" 1 247 ""
+v L "stream" 1 247 "int8" `276 
+f B "rcv_buffer_full" 1 247 "int8(int8 stream)" `275 
+f N "rcv_buffer_bytes" 1 248 ""
+f B "rcv_buffer_bytes" 1 248 "int16()" `277 
+f N "rcv_buffer_bytes" 1 249 ""
+v L "stream" 1 249 "int8" `279 
+f B "rcv_buffer_bytes" 1 249 "int16(int8 stream)" `278 
+f N "tx_buffer_full" 1 250 ""
+f B "tx_buffer_full" 1 250 "int8()" `280 
+f N "tx_buffer_full" 1 251 ""
+v L "stream" 1 251 "int8" `282 
+f B "tx_buffer_full" 1 251 "int8(int8 stream)" `281 
+f N "tx_buffer_bytes" 1 252 ""
+f B "tx_buffer_bytes" 1 252 "int16()" `283 
+f N "tx_buffer_bytes" 1 253 ""
+v L "stream" 1 253 "int8" `285 
+f B "tx_buffer_bytes" 1 253 "int16(int8 stream)" `284  "#use i2c() Prototypes:"
+f N "i2c_read" 1 256 ""
+f B "i2c_read" 1 256 "int8()" `286 
+f N "i2c_read" 1 257 ""
+v L "stream" 1 257 "int8" `288 
+f B "i2c_read" 1 257 "int8(int8 stream)" `287 
+f N "i2c_read" 1 258 ""
+v L "stream" 1 258 "int8" `290 
+v L "ack" 1 258 "int8" `291 
+f B "i2c_read" 1 258 "int8(int8 stream,int8 ack)" `289 
+f N "i2c_write" 1 259 ""
+v L "data" 1 259 "int8" `293 
+f B "i2c_write" 1 259 "int8(int8 data)" `292 
+f N "i2c_write" 1 260 ""
+v L "stream" 1 260 "int8" `295 
+v L "data" 1 260 "int8" `296 
+f B "i2c_write" 1 260 "int8(int8 stream,int8 data)" `294 
+f N "i2c_start" 1 261 ""
+f B "i2c_start" 1 261 "void()" `297 
+f N "i2c_start" 1 262 ""
+v L "stream" 1 262 "int8" `299 
+f B "i2c_start" 1 262 "void(int8 stream)" `298 
+f N "i2c_start" 1 263 ""
+v L "stream" 1 263 "int8" `301 
+v L "restart" 1 263 "int8" `302 
+f B "i2c_start" 1 263 "void(int8 stream,int8 restart)" `300 
+f N "i2c_stop" 1 264 ""
+f B "i2c_stop" 1 264 "void()" `303 
+f N "i2c_stop" 1 265 ""
+v L "stream" 1 265 "int8" `305 
+f B "i2c_stop" 1 265 "void(int8 stream)" `304 
+f N "i2c_isr_state" 1 266 ""
+f B "i2c_isr_state" 1 266 "int8()" `306 
+f N "i2c_slaveaddr" 1 267 ""
+v L "addr" 1 267 "int8" `308 
+f B "i2c_slaveaddr" 1 267 "void(int8 addr)" `307 
+f N "i2c_slaveaddr" 1 268 ""
+v L "stream" 1 268 "int8" `310 
+v L "addr" 1 268 "int8" `311 
+f B "i2c_slaveaddr" 1 268 "void(int8 stream,int8 addr)" `309 
+f N "i2c_poll" 1 269 ""
+f B "i2c_poll" 1 269 "int8()" `312 
+f N "i2c_poll" 1 270 ""
+v L "stream" 1 270 "int8" `314 
+f B "i2c_poll" 1 270 "int8(int8 stream)" `313 
+f N "i2c_init" 1 271 ""
+v L "baud" 1 271 "int32" `316 
+f B "i2c_init" 1 271 "void(int32 baud)" `315 
+f N "i2c_init" 1 272 ""
+v L "stream" 1 272 "int8" `318 
+v L "baud" 1 272 "int32" `319 
+f B "i2c_init" 1 272 "void(int8 stream,int32 baud)" `317  "#use spi() Prototypes:"
+f N "spi_xfer" 1 275 ""
+f B "spi_xfer" 1 275 "int8()" `320 
+f N "spi_xfer" 1 276 ""
+f G "spi_xfer" 1 276 "int16()" `321 
+f N "spi_xfer" 1 277 ""
+f G "spi_xfer" 1 277 "int32()" `321 
+f N "spi_xfer" 1 278 ""
+v L "data" 1 278 "int8" `322 
+f B "spi_xfer" 1 278 "int8(int8 data)" `321 
+f N "spi_xfer" 1 279 ""
+v L "data" 1 279 "int16" `324 
+f B "spi_xfer" 1 279 "int16(int16 data)" `323 
+f N "spi_xfer" 1 280 ""
+v L "data" 1 280 "int32" `326 
+f B "spi_xfer" 1 280 "int32(int32 data)" `325 
+f N "spi_xfer" 1 281 ""
+v L "stream" 1 281 "int8" `328 
+v L "data" 1 281 "int8" `329 
+f B "spi_xfer" 1 281 "int8(int8 stream,int8 data)" `327 
+f N "spi_xfer" 1 282 ""
+v L "stream" 1 282 "int8" `331 
+v L "data" 1 282 "int16" `332 
+f B "spi_xfer" 1 282 "int16(int8 stream,int16 data)" `330 
+f N "spi_xfer" 1 283 ""
+v L "stream" 1 283 "int8" `334 
+v L "data" 1 283 "int32" `335 
+f B "spi_xfer" 1 283 "int32(int8 stream,int32 data)" `333 
+f N "spi_xfer" 1 284 ""
+v L "stream" 1 284 "int8" `337 
+v L "data" 1 284 "int8" `338 
+v L "bits" 1 284 "int8" `339 
+f B "spi_xfer" 1 284 "int8(int8 stream,int8 data,int8 bits)" `336 
+f N "spi_xfer" 1 285 ""
+v L "stream" 1 285 "int8" `341 
+v L "data" 1 285 "int16" `342 
+v L "bits" 1 285 "int8" `343 
+f B "spi_xfer" 1 285 "int16(int8 stream,int16 data,int8 bits)" `340 
+f N "spi_xfer" 1 286 ""
+v L "stream" 1 286 "int8" `345 
+v L "data" 1 286 "int32" `346 
+v L "bits" 1 286 "int8" `347 
+f B "spi_xfer" 1 286 "int32(int8 stream,int32 data,int8 bits)" `344 
+f N "spi_init" 1 287 ""
+v L "baud" 1 287 "int32" `349 
+f B "spi_init" 1 287 "void(int32 baud)" `348 
+f N "spi_init" 1 288 ""
+v L "stream" 1 288 "int8" `351 
+v L "baud" 1 288 "int32" `352 
+f B "spi_init" 1 288 "void(int8 stream,int32 baud)" `350 
+f N "spi_speed" 1 289 ""
+v L "baud" 1 289 "int32" `354 
+f B "spi_speed" 1 289 "void(int32 baud)" `353 
+f N "spi_speed" 1 290 ""
+v L "stream" 1 290 "int8" `356 
+v L "baud" 1 290 "int32" `357 
+f B "spi_speed" 1 290 "void(int8 stream,int32 baud)" `355 
+f N "spi_speed" 1 291 ""
+v L "stream" 1 291 "int8" `359 
+v L "baud" 1 291 "int32" `360 
+v L "clock" 1 291 "int32" `361 
+f B "spi_speed" 1 291 "void(int8 stream,int32 baud,int32 clock)" `358 
+f N "spi_prewrite" 1 292 ""
+v L "data" 1 292 "int8" `363 
+f B "spi_prewrite" 1 292 "void(int8 data)" `362 
+f N "spi_prewrite" 1 293 ""
+v L "data" 1 293 "int16" `365 
+f B "spi_prewrite" 1 293 "void(int16 data)" `364 
+f N "spi_prewrite" 1 294 ""
+v L "data" 1 294 "int32" `367 
+f B "spi_prewrite" 1 294 "void(int32 data)" `366 
+f N "spi_prewrite" 1 295 ""
+v L "??65535" 1 295 "int8" `369 
+v L "data" 1 295 "int8" `370 
+f B "spi_prewrite" 1 295 "void(int8 ,int8 data)" `368 
+f N "spi_prewrite" 1 296 ""
+v L "??65535" 1 296 "int8" `372 
+v L "data" 1 296 "int16" `373 
+f B "spi_prewrite" 1 296 "void(int8 ,int16 data)" `371 
+f N "spi_prewrite" 1 297 ""
+v L "??65535" 1 297 "int8" `375 
+v L "data" 1 297 "int32" `376 
+f B "spi_prewrite" 1 297 "void(int8 ,int32 data)" `374 
+f N "spi_xfer_in" 1 298 ""
+f B "spi_xfer_in" 1 298 "int8()" `377 
+f N "spi_xfer_in" 1 299 ""
+f G "spi_xfer_in" 1 299 "int16()" `378 
+f N "spi_xfer_in" 1 300 ""
+f G "spi_xfer_in" 1 300 "int32()" `378 
+f N "spi_xfer_in" 1 301 ""
+v L "bits" 1 301 "int8" `379 
+f B "spi_xfer_in" 1 301 "int8(int8 bits)" `378 
+f N "spi_xfer_in" 1 302 ""
+v L "bits" 1 302 "int8" `381 
+f G "spi_xfer_in" 1 302 "int16(int8 bits)" `380 
+f N "spi_xfer_in" 1 303 ""
+v L "bits" 1 303 "int8" `381 
+f G "spi_xfer_in" 1 303 "int32(int8 bits)" `380 
+f N "spi_xfer_in" 1 304 ""
+v L "stream" 1 304 "int8" `381 
+v L "bits" 1 304 "int8" `382 
+f B "spi_xfer_in" 1 304 "int8(int8 stream,int8 bits)" `380 
+f N "spi_xfer_in" 1 305 ""
+v L "stream" 1 305 "int8" `381 
+v L "bits" 1 305 "int8" `385 
+f G "spi_xfer_in" 1 305 "int16(int8 stream,int8 bits)" `383 
+f N "spi_xfer_in" 1 306 ""
+v L "stream" 1 306 "int8" `381 
+v L "bits" 1 306 "int8" `385 
+f G "spi_xfer_in" 1 306 "int32(int8 stream,int8 bits)" `383  "#use rtos() Prototypes:"
+f N "rtos_run" 1 309 ""
+f B "rtos_run" 1 309 "void(int8 stream,int8 bits)" `383 
+f N "rtos_yield" 1 310 ""
+f B "rtos_yield" 1 310 "void(int8 bits)" `384 
+f N "rtos_enable" 1 311 ""
+v L "task" 1 311 "int8" `386 
+f B "rtos_enable" 1 311 "void(int8 task)" `385 
+f N "rtos_disable" 1 312 ""
+v L "task" 1 312 "int8" `388 
+f B "rtos_disable" 1 312 "void(int8 task)" `387 
+f N "rtos_terminate" 1 313 ""
+f B "rtos_terminate" 1 313 "void()" `389 
+f N "rtos_await" 1 314 ""
+v L "flag" 1 314 "int8" `391 
+f B "rtos_await" 1 314 "void(int8 flag)" `390 
+f N "rtos_wait" 1 315 ""
+v L "sem" 1 315 "int8" `393 
+f B "rtos_wait" 1 315 "void(int8 sem)" `392 
+f N "rtos_signal" 1 316 ""
+v L "sem" 1 316 "int8" `395 
+f B "rtos_signal" 1 316 "void(int8 sem)" `394 
+f N "rtos_msg_send" 1 317 ""
+v L "task" 1 317 "int8" `397 
+v L "msg" 1 317 "int8" `398 
+f B "rtos_msg_send" 1 317 "void(int8 task,int8 msg)" `396 
+f N "rtos_msg_read" 1 318 ""
+f B "rtos_msg_read" 1 318 "int8()" `399 
+f N "rtos_msg_poll" 1 319 ""
+f B "rtos_msg_poll" 1 319 "int8()" `400 
+f N "rtos_overrun" 1 320 ""
+v L "task" 1 320 "int8" `402 
+f B "rtos_overrun" 1 320 "int8(int8 task)" `401 
+f N "rtos_stats" 1 321 ""
+v L "task" 1 321 "int8" `404 
+v L "stat" 1 321 "*int8" `405 
+f B "rtos_stats" 1 321 "void(int8 task,*int8 stat)" `403  "#use timer() Prototypes:"
+f N "get_ticks" 1 324 ""
+f B "get_ticks" 1 324 "int8()" `406 
+f N "get_ticks" 1 325 ""
+f G "get_ticks" 1 325 "int16()" `407 
+f N "get_ticks" 1 326 ""
+f G "get_ticks" 1 326 "int32()" `407 
+f N "get_ticks" 1 327 ""
+v L "stream" 1 327 "int8" `408 
+f B "get_ticks" 1 327 "int8(int8 stream)" `407 
+f N "get_ticks" 1 328 ""
+v L "stream" 1 328 "int8" `410 
+f G "get_ticks" 1 328 "int16(int8 stream)" `409 
+f N "get_ticks" 1 329 ""
+v L "stream" 1 329 "int8" `410 
+f G "get_ticks" 1 329 "int32(int8 stream)" `409 
+f N "set_ticks" 1 330 ""
+v L "value" 1 330 "int8" `410 
+f B "set_ticks" 1 330 "void(int8 value)" `409 
+f N "set_ticks" 1 331 ""
+v L "value" 1 331 "int16" `412 
+f B "set_ticks" 1 331 "void(int16 value)" `411 
+f N "set_ticks" 1 332 ""
+v L "value" 1 332 "int32" `414 
+f B "set_ticks" 1 332 "void(int32 value)" `413 
+f N "set_ticks" 1 333 ""
+v L "stream" 1 333 "int8" `416 
+v L "value" 1 333 "int8" `417 
+f B "set_ticks" 1 333 "void(int8 stream,int8 value)" `415 
+f N "set_ticks" 1 334 ""
+v L "stream" 1 334 "int8" `419 
+v L "value" 1 334 "int16" `420 
+f B "set_ticks" 1 334 "void(int8 stream,int16 value)" `418 
+f N "set_ticks" 1 335 ""
+v L "stream" 1 335 "int8" `422 
+v L "value" 1 335 "int32" `423 
+f B "set_ticks" 1 335 "void(int8 stream,int32 value)" `421  "#use pwm() Prototypes:"
+f N "pwm_on" 1 338 ""
+f B "pwm_on" 1 338 "void()" `424 
+f N "pwm_on" 1 339 ""
+v L "stream" 1 339 "int8" `426 
+f B "pwm_on" 1 339 "void(int8 stream)" `425 
+f N "pwm_off" 1 340 ""
+f B "pwm_off" 1 340 "void()" `427 
+f N "pwm_off" 1 341 ""
+v L "stream" 1 341 "int8" `429 
+f B "pwm_off" 1 341 "void(int8 stream)" `428 
+f N "pwm_set_duty" 1 342 ""
+v L "duty" 1 342 "int16" `431 
+f B "pwm_set_duty" 1 342 "void(int16 duty)" `430 
+f N "pwm_set_duty" 1 343 ""
+v L "stream" 1 343 "int8" `433 
+v L "duty" 1 343 "int16" `434 
+f B "pwm_set_duty" 1 343 "void(int8 stream,int16 duty)" `432 
+f N "pwm_set_duty_percent" 1 344 ""
+v L "percent" 1 344 "int16" `436 
+f B "pwm_set_duty_percent" 1 344 "void(int16 percent)" `435 
+f N "pwm_set_duty_percent" 1 345 ""
+v L "stream" 1 345 "int8" `438 
+v L "percent" 1 345 "int16" `439 
+f B "pwm_set_duty_percent" 1 345 "void(int8 stream,int16 percent)" `437 
+f N "pwm_set_frequency" 1 346 ""
+v L "frequency" 1 346 "int32" `441 
+f B "pwm_set_frequency" 1 346 "void(int32 frequency)" `440 
+f N "pwm_set_frequency" 1 347 ""
+v L "stream" 1 347 "int8" `443 
+v L "frequency" 1 347 "int32" `444 
+f B "pwm_set_frequency" 1 347 "void(int8 stream,int32 frequency)" `442  "#use capture() Prototypes:"
+f N "get_capture_time" 1 350 ""
+f B "get_capture_time" 1 350 "int16()" `445 
+f N "get_capture_time" 1 351 ""
+v L "stream" 1 351 "int8" `447 
+f B "get_capture_time" 1 351 "int16(int8 stream)" `446 
+f N "get_capture_event" 1 352 ""
+f B "get_capture_event" 1 352 "int8()" `448 
+f N "get_capture_event" 1 353 ""
+v L "stream" 1 353 "int8" `450 
+f B "get_capture_event" 1 353 "int8(int8 stream)" `449  "Enviroment Prototypes:"
+c L "get_capture_event" 1 3 2 "FUNCTION"
+f N "goto_address" 1 366 ""
+v L "address" 1 366 "int16" `452 
+f B "goto_address" 1 366 "void(int16 address)" `451 
+f N "label_address" 1 367 ""
+v L "label" 1 367 "int16" `454 
+f B "label_address" 1 367 "int16(int16 label)" `453  "EEPROM Prototypes:"
+d G "__EEADDRESS__" 1 374 "unsigned int8"
+f N "read_eeprom" 1 377 ""
+v L "address" 1 377 "int8" `456 
+f B "read_eeprom" 1 377 "int8(int8 address)" `455 
+f N "write_eeprom" 1 378 ""
+v L "address" 1 378 "int8" `458 
+v L "value" 1 378 "int8" `459 
+f B "write_eeprom" 1 378 "void(int8 address,int8 value)" `457  "INT"
+c L "write_eeprom" 1 3 4 "FUNCTION"
+f N "enable_interrupts" 1 385 ""
+v L "interrupt" 1 385 "int32" `461 
+f B "enable_interrupts" 1 385 "void(int32 interrupt)" `460 
+f N "disable_interrupts" 1 386 ""
+v L "interrupt" 1 386 "int32" `463 
+f B "disable_interrupts" 1 386 "void(int32 interrupt)" `462 
+f N "clear_interrupt" 1 387 ""
+v L "interrupt" 1 387 "int32" `465 
+f B "clear_interrupt" 1 387 "void(int32 interrupt)" `464 
+f N "interrupt_active" 1 388 ""
+v L "interrupt" 1 388 "int32" `467 
+f B "interrupt_active" 1 388 "int8(int32 interrupt)" `466 
+f N "interrupt_enabled" 1 389 ""
+v L "interrupt" 1 389 "int32" `469 
+f B "interrupt_enabled" 1 389 "int8(int32 interrupt)" `468 
+f N "ext_int_edge" 1 390 ""
+v L "source" 1 390 "int8" `471 
+v L "edge" 1 390 "int8" `472 
+f B "ext_int_edge" 1 390 "void(int8 source,int8 edge)" `470 
+f N "jump_to_isr" 1 391 ""
+v L "address" 1 391 "int16" `474 
+f B "jump_to_isr" 1 391 "void(int16 address)" `473  "Constants used in EXT_INT_EDGE() are:"
+d G "L_TO_H" 1 393 "0x40"
+d G "H_TO_L" 1 394 "0"
+d G "GLOBAL" 1 396 "0x0B80"
+d G "INT_RTCC" 1 397 "0x000B20"
+d G "INT_RB" 1 398 "0x00FF0B08"
+d G "INT_EXT_L2H" 1 399 "0x50000B10"
+d G "INT_EXT_H2L" 1 400 "0x60000B10"
+d G "INT_EXT" 1 401 "0x000B10"
+d G "INT_EEPROM" 1 402 "0x000B40"
+d G "INT_TIMER0" 1 403 "0x000B20"
+D G "BME_W" 0 7 "0xEC" "0x76 << 1 (use 0xEE for 0x77)"
+D G "BME_R" 0 8 "0xED"
+F N "bme_rd8" 0 10 ""
+V L "reg" 0 10 "int8" `484 
+F G "bme_rd8" 0 10 "int8(int8 reg)" `483 
+V L "v" 0 11 "int8" `485 
+F N "bme_wr8" 0 22 ""
+V L "reg" 0 22 "int8" `487 
+V L "val" 0 22 "int8" `488 
+F G "bme_wr8" 0 22 "void(int8 reg,int8 val)" `486 
+F N "MAIN" 0 30 ""
+F G "MAIN" 0 30 "void()" `489 
+V L "id" 0 31 "int8" `490 
+V L "t_msb" 0 31 "int8" `491 
+V L "t_lsb" 0 31 "int8" `492 
+V L "t_xlsb" 0 31 "int8" `493 
+C L "MAIN" 0 34 2 "FUNCTION"
+F B "reset_cpu" 0 0
+F B "abs" 1 0
+F B "sleep" 0 0
+F B "delay_cycles" 1 0
+F B "read_bank" 2 0
+F B "write_bank" 3 0
+F B "shift_left" 2 2
+F B "shift_right" 2 2
+F B "rotate_left" 2 0
+F B "rotate_right" 2 0
+F B "_mul" 2 0
+F B "memset" 3 0
+F B "isamoung" 2 0
+F B "isamong" 2 0
+F B "bit_set" 2 0
+F B "bit_clear" 2 0
+F B "bit_test" 2 0
+F B "toupper" 1 0
+F B "tolower" 1 0
+F B "swap" 1 0
+F B "printf" 1 255
+F B "fprintf" 1 255
+F B "sprintf" 1 255
+F B "scanf" 1 255
+F B "fscanf" 1 255
+F B "make8" 2 0
+F B "make16" 2 0
+F B "make32" 1 255
+F B "label_address" 1 1
+F B "goto_address" 1 0
+F B "_va_arg" 1 0
+F B "offsetofbit" 2 2
+F B "_iosctrl" 1 2
+F B "profileout" 1 2
+F B "enable_interrupts" 1 0
+F B "disable_interrupts" 1 0
+F B "interrupt_active" 1 0
+F B "clear_interrupt" 1 0
+F B "interrupt_enabled" 1 0
+F B "jump_to_isr" 1 0
+F B "ext_int_edge" 1 2
+F B "read_eeprom" 1 0
+F B "write_eeprom" 2 0
+F B "strcpy" 2 0
+F B "memcpy" 3 0
+F B "strstr100" 2 0
+F B "output_high" 1 0
+F B "output_low" 1 0
+F B "input" 1 0
+F B "input_state" 1 0
+F B "output_float" 1 0
+F B "output_drive" 1 0
+F B "output_bit" 1 1
+F B "output_toggle" 1 0
+F B "output_a" 1 0
+F B "output_b" 1 0
+F B "input_a" 0 0
+F B "input_b" 0 0
+F B "set_tris_a" 1 0
+F B "set_tris_b" 1 0
+F B "get_tris_a" 0 0
+F B "get_tris_b" 0 0
+F B "input_change_a" 0 0
+F B "input_change_b" 0 0
+F B "port_b_pullups" 1 0
+F B "setup_counters" 2 0
+F B "setup_wdt" 1 0
+F B "restart_cause" 0 0
+F B "restart_wdt" 0 0
+F B "get_rtcc" 0 0
+F B "set_rtcc" 1 0
+F B "get_timer0" 0 0
+F B "set_timer0" 1 0
+F B "setup_timer_0" 1 0
+F B "delay_ms" 1 0
+F B "delay_us" 1 0
+F B "i2c_read" 0 2
+F B "i2c_write" 1 2
+F B "i2c_start" 0 2
+F B "i2c_stop" 0 1
+F B "i2c_isr_state" 0 1

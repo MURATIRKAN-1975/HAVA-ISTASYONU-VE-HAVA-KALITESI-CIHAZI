@@ -1,0 +1,30 @@
+[PROJECT]
+Target=PIC16F84A_BME280.hex
+Processor_Text=PIC16F84A
+CCSVersion=5.049
+Compiler=PCM
+[Target Data]
+FileList=PIC16F84A_BME280.c
+[PIC16F84A_BME280.c]
+Type=4
+[mru-list]
+1=PIC16F84A_BME280.c
+
+[defines]
+buildcount=2
+
+[ProjectLog]
+Days=1
+D1=23-12-2026
+D1_L=3
+D1_L1=[69543]Project Closed.
+D1_L2=[69575]Project Opened.
+D1_L3=[69586]Project Closed.
+
+[Opened Files]
+1=PIC16F84A_BME280.c
+t1=1
+Count=1
+[Units]
+Count=1
+1=PIC16F84A_BME280 (main)

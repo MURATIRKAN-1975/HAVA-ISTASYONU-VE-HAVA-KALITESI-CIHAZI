@@ -1,0 +1,350 @@
+CCS PCM C Compiler, Version 5.049, 5967               23-Ara-26 19:19
+
+               Filename:   C:\Users\mur77\OneDrive\Desktop\PIC16F84A\PIC16F84A_BME280.lst
+
+               ROM used:   271 words (26%)
+                           Largest free fragment is 753
+               RAM used:   9 (13%) at main() level
+                           13 (19%) worst case
+               Stack used: 2 locations
+               Stack size: 8
+
+*
+0000:  MOVLW  00
+0001:  MOVWF  0A
+0002:  GOTO   0E2
+0003:  NOP
+.................... #include <16F84A.h> 
+.................... //////////// Standard Header file for the PIC16F84A device //////////////// 
+.................... /////////////////////////////////////////////////////////////////////////// 
+.................... ////        (C) Copyright 1996, 2014 Custom Computer Services          //// 
+.................... //// This source code may only be used by licensed users of the CCS C  //// 
+.................... //// compiler.  This source code may only be distributed to other      //// 
+.................... //// licensed users of the CCS C compiler.  No other use, reproduction //// 
+.................... //// or distribution is permitted without written permission.          //// 
+.................... //// Derivative programs created using this software in object code    //// 
+.................... //// form are not restricted in any way.                               //// 
+.................... /////////////////////////////////////////////////////////////////////////// 
+.................... #device PIC16F84A 
+....................  
+.................... #list 
+....................  
+.................... #FUSES XT, NOWDT, NOPROTECT 
+.................... #use delay(clock=4000000) 
+0004:  MOVLW  16
+0005:  MOVWF  04
+0006:  MOVF   00,W
+0007:  BTFSC  03.2
+0008:  GOTO   017
+0009:  MOVLW  01
+000A:  MOVWF  0D
+000B:  CLRF   0C
+000C:  DECFSZ 0C,F
+000D:  GOTO   00C
+000E:  DECFSZ 0D,F
+000F:  GOTO   00B
+0010:  MOVLW  4A
+0011:  MOVWF  0C
+0012:  DECFSZ 0C,F
+0013:  GOTO   012
+0014:  GOTO   015
+0015:  DECFSZ 00,F
+0016:  GOTO   009
+0017:  RETURN
+....................  
+.................... #use i2c(master, sda=PIN_A0, scl=PIN_A1, slow) 
+0018:  MOVLW  08
+0019:  MOVWF  0D
+001A:  NOP
+001B:  BCF    05.1
+001C:  BSF    03.5
+001D:  BCF    05.1
+001E:  NOP
+001F:  BCF    03.5
+0020:  RLF    17,F
+0021:  BCF    05.0
+0022:  BTFSS  03.0
+0023:  GOTO   027
+0024:  BSF    03.5
+0025:  BSF    05.0
+0026:  BCF    03.5
+0027:  BTFSC  03.0
+0028:  GOTO   02C
+0029:  BSF    03.5
+002A:  BCF    05.0
+002B:  BCF    03.5
+002C:  BSF    03.5
+002D:  BSF    05.1
+002E:  BCF    03.5
+002F:  BTFSS  05.1
+0030:  GOTO   02F
+0031:  DECFSZ 0D,F
+0032:  GOTO   01A
+0033:  NOP
+0034:  BCF    05.1
+0035:  BSF    03.5
+0036:  BCF    05.1
+0037:  NOP
+0038:  BSF    05.0
+0039:  NOP
+003A:  NOP
+003B:  BSF    05.1
+003C:  BCF    03.5
+003D:  BTFSS  05.1
+003E:  GOTO   03D
+003F:  CLRF   0D
+0040:  NOP
+0041:  BTFSC  05.0
+0042:  BSF    0D.0
+0043:  BCF    05.1
+0044:  BSF    03.5
+0045:  BCF    05.1
+0046:  BCF    03.5
+0047:  BCF    05.0
+0048:  BSF    03.5
+0049:  BCF    05.0
+004A:  BCF    03.5
+004B:  RETURN
+*
+0076:  MOVLW  08
+0077:  MOVWF  18
+0078:  MOVF   0C,W
+0079:  MOVWF  19
+007A:  BSF    03.5
+007B:  BSF    05.0
+007C:  NOP
+007D:  BSF    05.1
+007E:  BCF    03.5
+007F:  BTFSS  05.1
+0080:  GOTO   07F
+0081:  BTFSC  05.0
+0082:  BSF    03.0
+0083:  BTFSS  05.0
+0084:  BCF    03.0
+0085:  RLF    0D,F
+0086:  NOP
+0087:  BSF    03.5
+0088:  BCF    05.1
+0089:  BCF    03.5
+008A:  BCF    05.1
+008B:  DECFSZ 18,F
+008C:  GOTO   07A
+008D:  BSF    03.5
+008E:  BSF    05.0
+008F:  NOP
+0090:  BCF    03.5
+0091:  BCF    05.0
+0092:  MOVF   19,W
+0093:  BTFSC  03.2
+0094:  GOTO   098
+0095:  BSF    03.5
+0096:  BCF    05.0
+0097:  BCF    03.5
+0098:  NOP
+0099:  BSF    03.5
+009A:  BSF    05.1
+009B:  BCF    03.5
+009C:  BTFSS  05.1
+009D:  GOTO   09C
+009E:  NOP
+009F:  BCF    05.1
+00A0:  BSF    03.5
+00A1:  BCF    05.1
+00A2:  NOP
+00A3:  BCF    03.5
+00A4:  BCF    05.0
+00A5:  BSF    03.5
+00A6:  BCF    05.0
+....................  
+.................... #define BME_W 0xEC   // 0x76 << 1 (use 0xEE for 0x77) 
+.................... #define BME_R 0xED 
+....................  
+.................... static unsigned int8 bme_rd8(unsigned int8 reg) { 
+....................    unsigned int8 v; 
+....................    i2c_start(); 
+*
+004C:  BSF    03.5
+004D:  BSF    05.0
+004E:  NOP
+004F:  BSF    05.1
+0050:  NOP
+0051:  BCF    03.5
+0052:  BCF    05.0
+0053:  BSF    03.5
+0054:  BCF    05.0
+0055:  NOP
+0056:  BCF    03.5
+0057:  BCF    05.1
+0058:  BSF    03.5
+0059:  BCF    05.1
+....................    i2c_write(BME_W); 
+005A:  MOVLW  EC
+005B:  BCF    03.5
+005C:  MOVWF  17
+005D:  CALL   018
+....................    i2c_write(reg); 
+005E:  MOVF   15,W
+005F:  MOVWF  17
+0060:  CALL   018
+....................    i2c_start(); 
+0061:  BSF    03.5
+0062:  BSF    05.0
+0063:  NOP
+0064:  BSF    05.1
+0065:  NOP
+0066:  BCF    03.5
+0067:  BTFSS  05.1
+0068:  GOTO   067
+0069:  BCF    05.0
+006A:  BSF    03.5
+006B:  BCF    05.0
+006C:  NOP
+006D:  BCF    03.5
+006E:  BCF    05.1
+006F:  BSF    03.5
+0070:  BCF    05.1
+....................    i2c_write(BME_R); 
+0071:  MOVLW  ED
+0072:  BCF    03.5
+0073:  MOVWF  17
+0074:  CALL   018
+....................    v = i2c_read(0); 
+0075:  CLRF   0C
+*
+00A7:  BCF    03.5
+00A8:  MOVF   0D,W
+00A9:  MOVWF  16
+....................    i2c_stop(); 
+00AA:  BSF    03.5
+00AB:  BCF    05.0
+00AC:  NOP
+00AD:  BSF    05.1
+00AE:  BCF    03.5
+00AF:  BTFSS  05.1
+00B0:  GOTO   0AF
+00B1:  NOP
+00B2:  GOTO   0B3
+00B3:  NOP
+00B4:  BSF    03.5
+00B5:  BSF    05.0
+00B6:  NOP
+....................    return v; 
+00B7:  BCF    03.5
+00B8:  MOVF   16,W
+00B9:  MOVWF  0D
+00BA:  RETURN
+.................... } 
+....................  
+.................... static void bme_wr8(unsigned int8 reg, unsigned int8 val) { 
+....................    i2c_start(); 
+00BB:  BSF    03.5
+00BC:  BSF    05.0
+00BD:  NOP
+00BE:  BSF    05.1
+00BF:  NOP
+00C0:  BCF    03.5
+00C1:  BCF    05.0
+00C2:  BSF    03.5
+00C3:  BCF    05.0
+00C4:  NOP
+00C5:  BCF    03.5
+00C6:  BCF    05.1
+00C7:  BSF    03.5
+00C8:  BCF    05.1
+....................    i2c_write(BME_W); 
+00C9:  MOVLW  EC
+00CA:  BCF    03.5
+00CB:  MOVWF  17
+00CC:  CALL   018
+....................    i2c_write(reg); 
+00CD:  MOVF   15,W
+00CE:  MOVWF  17
+00CF:  CALL   018
+....................    i2c_write(val); 
+00D0:  MOVF   16,W
+00D1:  MOVWF  17
+00D2:  CALL   018
+....................    i2c_stop(); 
+00D3:  BSF    03.5
+00D4:  BCF    05.0
+00D5:  NOP
+00D6:  BSF    05.1
+00D7:  BCF    03.5
+00D8:  BTFSS  05.1
+00D9:  GOTO   0D8
+00DA:  NOP
+00DB:  GOTO   0DC
+00DC:  NOP
+00DD:  BSF    03.5
+00DE:  BSF    05.0
+00DF:  NOP
+00E0:  BCF    03.5
+00E1:  RETURN
+.................... } 
+....................  
+.................... void main(void) { 
+00E2:  MOVF   03,W
+00E3:  ANDLW  1F
+00E4:  MOVWF  03
+....................    unsigned int8 id, t_msb, t_lsb, t_xlsb; 
+....................  
+....................    delay_ms(10); 
+00E5:  MOVLW  0A
+00E6:  MOVWF  16
+00E7:  CALL   004
+....................    id = bme_rd8(0xD0); // Expect 0x60 for BME280 
+00E8:  MOVLW  D0
+00E9:  MOVWF  15
+00EA:  CALL   04C
+00EB:  MOVF   0D,W
+00EC:  MOVWF  11
+....................  
+....................    // ctrl_hum (0xF2) = osrs_h x1, then ctrl_meas (0xF4) = osrs_t/p x1 + normal mode 
+....................    bme_wr8(0xF2, 0x01); 
+00ED:  MOVLW  F2
+00EE:  MOVWF  15
+00EF:  MOVLW  01
+00F0:  MOVWF  16
+00F1:  CALL   0BB
+....................    bme_wr8(0xF4, 0x27); 
+00F2:  MOVLW  F4
+00F3:  MOVWF  15
+00F4:  MOVLW  27
+00F5:  MOVWF  16
+00F6:  CALL   0BB
+....................  
+....................    while (TRUE) { 
+....................       t_msb  = bme_rd8(0xFA); 
+00F7:  MOVLW  FA
+00F8:  MOVWF  15
+00F9:  CALL   04C
+00FA:  MOVF   0D,W
+00FB:  MOVWF  12
+....................       t_lsb  = bme_rd8(0xFB); 
+00FC:  MOVLW  FB
+00FD:  MOVWF  15
+00FE:  CALL   04C
+00FF:  MOVF   0D,W
+0100:  MOVWF  13
+....................       t_xlsb = bme_rd8(0xFC); 
+0101:  MOVLW  FC
+0102:  MOVWF  15
+0103:  CALL   04C
+0104:  MOVF   0D,W
+0105:  MOVWF  14
+....................       (void)id; (void)t_msb; (void)t_lsb; (void)t_xlsb; 
+....................       delay_ms(1000); 
+0106:  MOVLW  04
+0107:  MOVWF  15
+0108:  MOVLW  FA
+0109:  MOVWF  16
+010A:  CALL   004
+010B:  DECFSZ 15,F
+010C:  GOTO   108
+010D:  GOTO   0F7
+....................    } 
+.................... } 
+010E:  SLEEP
+
+Configuration Fuses:
+   Word  1: 3FF1   XT NOWDT PUT NOPROTECT

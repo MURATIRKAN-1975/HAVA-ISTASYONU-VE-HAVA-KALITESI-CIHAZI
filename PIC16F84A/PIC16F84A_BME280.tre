@@ -1,0 +1,22 @@
+ÀÄPIC16F84A_BME280
+   ÀÄMAIN  0/45  Ram=5
+      ÃÄ@cinit1  (Inline)  Ram=0
+      ÃÄ@delay_ms1  0/20  Ram=1
+      ÃÄbme_rd8  0/111  Ram=2
+      ³  ÃÄ@I2C_WRITE_1  0/52  Ram=1
+      ³  ÃÄ@I2C_WRITE_1  0/52  Ram=1
+      ³  ÃÄ@I2C_WRITE_1  0/52  Ram=1
+      ³  ÀÄ@I2C_READ_1  (Inline)  Ram=3
+      ÃÄbme_wr8  0/39  Ram=2
+      ³  ÃÄ@I2C_WRITE_1  0/52  Ram=1
+      ³  ÃÄ@I2C_WRITE_1  0/52  Ram=1
+      ³  ÀÄ@I2C_WRITE_1  0/52  Ram=1
+      ÃÄbme_wr8  0/39  Ram=2
+      ³  ÀÄ*
+      ÃÄbme_rd8  0/111  Ram=2
+      ³  ÀÄ*
+      ÃÄbme_rd8  0/111  Ram=2
+      ³  ÀÄ*
+      ÃÄbme_rd8  0/111  Ram=2
+      ³  ÀÄ*
+      ÀÄ@delay_ms1  0/20  Ram=1
